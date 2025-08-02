@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FoodZone - Zomato Clone</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fff;
+    }
+    header {
+      background-color: #e23744;
+      color: white;
+      padding: 1rem 2rem;
+      text-align: center;
+    }
+    nav {
+      background-color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #ddd;
+    }
+    nav input {
+      padding: 0.5rem;
+      width: 50%;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    .hero {
+      background-image: url('https://source.unsplash.com/1600x600/?food');
+      background-size: cover;
+      background-position: center;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 5px #000;
+      font-size: 2rem;
+      font-weight: bold;
+    }
+    .restaurants {
+      padding: 2rem;
+    }
+    .restaurant-card {
+      border: 1px solid #eee;
+      border-radius: 10px;
+      padding: 1rem;
+      margin-bottom: 1rem;
+      display: flex;
+      gap: 1rem;
+    }
+    .restaurant-card img {
+      width: 120px;
+      height: 80px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    footer {
+      background-color: #e23744;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>FoodZone</h1>
+    <p>Discover the best food & restaurants around you</p>
+  </header>
+
+  <nav>
+    <div><strong>Location:</strong> Your City</div>
+    <input type="text" placeholder="Search for restaurants, cuisine or dishes">
+  </nav>
+
+  <div class="hero">
+    Delicious Food, Delivered Fast 🍔
+  </div>
+
+  <section class="restaurants">
+    <h2>Popular Restaurants</h2>
+
+    <div class="restaurant-card">
+      <img src="https://source.unsplash.com/400x300/?burger" alt="Burger">
+      <div>
+        <h3>Big Burger Hub</h3>
+        <p>Burgers, Fast Food | ₹200 for one</p>
+        <p>⭐ 4.2 (500+ ratings)</p>
+      </div>
+    </div>
+
+    <div class="restaurant-card">
+      <img src="https://source.unsplash.com/400x300/?pizza" alt="Pizza">
+      <div>
+        <h3>Cheesy Pizza</h3>
+        <p>Italian, Pizza | ₹250 for one</p>
+        <p>⭐ 4.5 (800+ ratings)</p>
+      </div>
+    </div>
+
+    <div class="restaurant-card">
+      <img src="https://source.unsplash.com/400x300/?biryani" alt="Biryani">
+      <div>
+        <h3>Biryani Express</h3>
+        <p>Hyderabadi, Indian | ₹180 for one</p>
+        <p>⭐ 4.0 (1k+ ratings)</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 FoodZone | Built for practice only
+  </footer>
+
+</body>
+</html>
+
